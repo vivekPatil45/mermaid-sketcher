@@ -131,6 +131,3 @@ export default function Home() {
     </div>
   );
 }
-
-
-// AIzaSyAdQGn2LRrxgK8EaHwDwcwCH5IN7Etzd2c

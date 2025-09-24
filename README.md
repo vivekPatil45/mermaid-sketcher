@@ -1,127 +1,96 @@
-# 🖼️ AI Diagram Creator
+<div align="center">
+  <img src="./public/m-icon.svg" alt="Logo" width="50" style="vertical-align: middle;" />
+  <h1 style="display: inline; font-size: 2.2em; font-weight: bold; margin-left: 10px;">AI Diagram Creator</h1>
+  <p style="margin-top: 4px; color: #6b7280;">Create beautiful diagrams with Mermaid.js powered by Gemini AI</p>
+</div>
 
-Create beautiful diagrams with **Mermaid syntax** and **AI assistance**.
-Easily generate, visualize, and export diagrams with a clean and modern UI.
+<hr style="margin: 24px 0;" />
 
----
+<h2>📖 Description</h2>
+<p>
+  AI-powered diagram generator using <b>Mermaid.js</b> and <b>Google Gemini API</b>. Users can enter prompts, and the system automatically generates Mermaid diagram syntax and renders it into interactive SVG diagrams. 
+  The app also provides a local API key management system, a preview panel, and export functionality.
+</p>
 
-## 📖 Description
+<hr style="margin: 24px 0;" />
 
-AI-powered diagramming tool that allows users to:
+<h2>🛠 Tech Stack</h2>
+<ul>
+  <li>⚡ <b>Next.js 14</b> – React framework</li>
+  <li>🎨 <b>TailwindCSS + shadcn/ui</b> – Modern UI styling</li>
+  <li>🖌 <b>Mermaid.js</b> – Diagram rendering engine</li>
+  <li>🤖 <b>Gemini API</b> – AI-powered diagram generation</li>
+  <li>🌙 Dark/Light Theme Toggle – Theme system</li>
+</ul>
 
-* Write **Mermaid.js** syntax.
-* Generate and preview diagrams instantly.
-* Export diagrams as images.
-* Toggle between **light/dark themes**.
-* Powered by **Gemini API integration**.
+<hr style="margin: 24px 0;" />
 
----
+<h2>🌐 API Endpoints</h2>
+<table>
+  <tr>
+    <th>Method</th>
+    <th>Endpoint</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>POST</td>
+    <td>/api/generate</td>
+    <td>Generate diagram code from prompt</td>
+  </tr>
+</table>
 
-## 📂 Project Structure
+<hr style="margin: 24px 0;" />
+<h2>📷 Screenshots</h2>
+<p>Add your project screenshots here (UI, diagram preview, dark/light mode).</p>
 
-```
-ai-diagram-creator/
-├── public/             # Static assets (icons, logos, images)
-├── src/               
-│   ├── app/            # Next.js App Router pages
-│   ├── components/     # Reusable UI components
-│   ├── styles/         # Global styles
-│   └── utils/          # Helper functions & API integration
-├── .env                # Environment variables
-├── package.json
-└── README.md
-```
+<div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-top: 1rem;">
+  <div style="text-align: center;">
+    <img src="./public/aiprompt.png" alt="AI Prompt UI" width="300" style="border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);" />
+    <p style="margin-top: 0.5rem; font-size: 0.875rem;">AI Prompt Input</p>
+  </div>
+  
+  <div style="text-align: center;">
+    <img src="./public/code.png" alt="Generated Code" width="300" style="border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);" />
+    <p style="margin-top: 0.5rem; font-size: 0.875rem;">Generated Mermaid Code</p>
+  </div>
+</div>
+<hr style="margin: 24px 0;" />
 
----
+<h2>🚀 Getting Started</h2>
+<ol>
+  <li>Clone the repository:
+    <pre><code>git clone https://github.com/vivekPatil45/ai-diagram-creator.git
+cd ai-diagram-creator</code></pre>
+  </li>
+  <li>Install dependencies:
+    <pre><code>npm install</code></pre>
+  </li>
+  <li>Run the development server:
+    <pre><code>npm run dev</code></pre>
+  </li>
+  <li>Open in Browser:
+    <pre><code>http://localhost:3000</code></pre>
+  </li>
+</ol>
 
-## 🛠 Tech Stack
+<hr style="margin: 24px 0;" />
 
-* ⚡ **Next.js 14** – React framework
-* 🎨 **TailwindCSS + shadcn/ui** – Modern UI styling
-* 🖌 **Mermaid.js** – Diagram rendering engine
-* 🤖 **Gemini API** – AI-powered diagram generation
-* 🌙 **Dark/Light Theme Toggle** – Theme system
+<h2>✨ Features</h2>
+<ul>
+  <li>🔑 Local API Key Management (using localStorage)</li>
+  <li>📝 AI-powered Mermaid syntax generation using Gemini API</li>
+  <li>🎨 Real-time diagram preview</li>
+  <li>📂 Export diagrams as SVG</li>
+</ul>
 
----
+<hr style="margin: 24px 0;" />
 
-## ⚙️ .env File Structure
+<h2>👨‍💻 Author</h2>
+<p>✨ Developed with passion by <b>Vivek Patil</b> 🚀</p>
+<ul>
+  <li>🔗 <b>Portfolio:</b> <a href="https://vivek45.vercel.app" target="_blank">vivek45.vercel.app</a></li>
+  <li>💻 <b>GitHub:</b> <a href="https://github.com/vivekPatil45" target="_blank">github.com/vivekPatil45</a></li>
+  <li>🌐 <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/vivek-patil-76a563260/" target="_blank">Vivek Patil</a></li>
+</ul>
 
-```env
-NEXT_PUBLIC_API_KEY=your_gemini_api_key
-NEXT_PUBLIC_BASE_URL=http://localhost:3000
-```
-
----
-
-## 🌐 API Endpoints
-
-| Method | Endpoint        | Description                       |
-| ------ | --------------- | --------------------------------- |
-| POST   | `/api/generate` | Generate diagram code from prompt |
-| GET    | `/api/health`   | Health check for the backend      |
-
----
-
-## 🖼 Screenshots
-
-> Add your project screenshots here (UI, diagram preview, dark/light mode).
-
----
-
-## 🚀 Getting Started
-
-### 1️⃣ Clone the repository
-
-```bash
-git clone https://github.com/vivekPatil45/ai-diagram-creator.git
-cd ai-diagram-creator
-```
-
-### 2️⃣ Setup Backend
-
-* Ensure Node.js (>=18) is installed.
-* Install dependencies:
-
-```bash
-npm install
-```
-
-### 3️⃣ Setup Frontend
-
-* Add your `.env` file in the project root.
-* Run the development server:
-
-```bash
-npm run dev
-```
-
-### 4️⃣ Open in Browser
-
-Visit:
-
-```
-http://localhost:3000
-```
-
----
-
-## ✨ Features
-
-✅ AI-powered diagram generation using Gemini API
-✅ Real-time Mermaid.js diagram rendering
-✅ Export diagrams as **PNG/SVG**
-✅ Beautiful **glassmorphism UI**
-✅ Light/Dark mode toggle
-✅ Responsive and modern design
-
----
-
-## 👨‍💻 Author
-
-✨ Developed with passion by **Vivek Patil** 🚀
-
-🔗 **Portfolio:** [vivek45.vercel.app](https://vivek45.vercel.app/)
-💻 **GitHub:** [github.com/vivekPatil45](https://github.com/vivekPatil45)
-🌐 **LinkedIn:** [Vivek Patil](https://www.linkedin.com/in/vivek-patil-76a563260/)
-
----
+<hr style="margin: 24px 0;" />

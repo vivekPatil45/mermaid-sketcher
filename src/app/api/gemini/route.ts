@@ -15,7 +15,7 @@ export async function POST(req: NextRequest) {
     const genAI = new GoogleGenerativeAI(apiKey);
     const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
 
-    // Use a string directly instead of nested contents/parts
+    // Use a string directly for generating content
     const result = await model.generateContent(
       `Generate only Mermaid diagram syntax for: "${prompt}"`
     );
@@ -26,11 +26,13 @@ export async function POST(req: NextRequest) {
     diagram = diagram.replace(/```(mermaid)?/g, "").trim();
 
     return NextResponse.json({ diagram });
-  } catch (err: any) {
+  } catch (err: unknown) {
     console.error("Gemini API Error:", err);
-    return NextResponse.json(
-      { error: err.message || "Failed to generate diagram" },
-      { status: 500 }
-    );
+
+    // Narrow the error type safely
+    const message =
+      err instanceof Error ? err.message : "Failed to generate diagram";
+
+    return NextResponse.json({ error: message }, { status: 500 });
   }
 }
